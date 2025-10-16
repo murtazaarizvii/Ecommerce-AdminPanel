@@ -1,0 +1,123 @@
+/* =============== SIDEBAR STYLES =============== */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: linear-gradient(180deg, #1e1e2f 0%, #282848 100%);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 18px;
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.25);
+  z-index: 100;
+  transition: all 0.3s ease;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  text-align: left;
+  color: #74b9ff;
+  margin-bottom: 35px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar ul li {
+  margin: 12px 0;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  color: #dcdde1;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.sidebar a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #74b9ff;
+  transform: translateX(5px);
+}
+
+.icon {
+  margin-right: 12px;
+  font-size: 18px;
+}
+
+/* Active link highlight */
+.sidebar a.active {
+  background: rgba(116, 185, 255, 0.15);
+  color: #74b9ff;
+  font-weight: 500;
+}
+
+/* Dropdown */
+.dropdown-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.arrow {
+  font-size: 12px;
+  transition: transform 0.3s;
+}
+
+.arrow.open {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  list-style: none;
+  padding-left: 18px;
+  margin-top: 5px;
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.4s ease;
+}
+
+.dropdown-menu.open {
+  max-height: 250px;
+}
+
+.dropdown-menu a {
+  font-size: 14px;
+  padding: 8px 12px;
+  color: #b2bec3;
+}
+
+.dropdown-menu a:hover {
+  background-color: rgba(116, 185, 255, 0.1);
+  color: #fff;
+}
+
+/* Collapsed sidebar (optional) */
+.sidebar.collapsed {
+  width: 80px;
+}
+
+.sidebar.collapsed a span {
+  display: none;
+}
+
+/* Sidebar scroll fix */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
